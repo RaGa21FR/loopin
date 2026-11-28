@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "loopin-mvp",
+    "slug": "loopin-mvp",
+    "version": "1.0.1",
+    "platforms": [
+      "android"
+    ],
+    "orientation": "portrait",
+    "icon": "./assets/icon.jpg",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.loopin.app",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+   "android": {
+  "adaptiveIcon": {
+    "foregroundImage": "./assets/icon.jpg",
+    "backgroundColor": "#0D0D1A"
+  },
+  "predictiveBackGestureEnabled": false,
+  "package": "com.loopin.app",
+  "versionCode": 2
+},
+    "extra": {
+      "eas": {
+        "projectId": "e6aaccc4-c972-4793-a20e-906d7626756f"
+      }
+    }
+  }}
